@@ -1,3 +1,15 @@
+# Value & Types
+
+* Boolean (true or false)
+* Null (geen waarde vb: null > 0)
+* Undefined (x Kan de waarde niet vinden)
+* Number (nummer)
+* String ("" )
+* Symbol (symbool () )
+* Object (Lijst vb: var person = { firstName: "John",lastName: "Doe")
+
+***
+
 ## ECMAScript
 
 ECMAScript is waarop JavaScript is op gebaseerd. De afkorting daar die ze daar voor gebruiken is ES.
