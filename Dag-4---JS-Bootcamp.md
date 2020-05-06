@@ -27,3 +27,7 @@ function dogName(name) {
   console.log("My dog name is " + name);
 }
 ***
+
+
+## Closure
+Leest ook buiten de functions. Het laat de eerste bovenliggende functielezen
