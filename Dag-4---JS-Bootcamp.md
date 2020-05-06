@@ -11,7 +11,7 @@ Soorten Scope
 * Block scope
 
 ## Hoisting
-Laat declarations en variable en function blijven werken ook al staat het boven aan je code. Het staat dus al in zijn geheugen.  het maakt dan niet uit of je in het begin declareerd of daarna.
+Declarations blijven werken ook al staat het boven aan je functions en variable. Het staat dus al in zijn geheugen. Het maakt dan niet uit of je in het begin declareerd of daarna.
 
 
 ***
