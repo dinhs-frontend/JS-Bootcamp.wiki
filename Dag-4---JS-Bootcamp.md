@@ -30,4 +30,4 @@ function dogName(name) {
 
 
 ## Closure
-Leest ook buiten de functions. Het laat de eerste bovenliggende functielezen
+Leest ook buiten de functions. Het laat de eerste bovenliggende functie lezen.
